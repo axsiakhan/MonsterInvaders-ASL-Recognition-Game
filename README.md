@@ -56,6 +56,5 @@ With the glove, the symbols are **1, 2, 6, 7, 8 and 9**. With switches, all 18 s
 | `flex_test_top.v` | Stand-alone flex sensor test |
 | `basys3.xdc` | Pin constraints |
 
-## Team
 
-Aasia Khan, Zoya Fatima, Anaya Hussain and Azlan Ansari.
+
